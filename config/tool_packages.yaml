@@ -1,0 +1,58 @@
+# Saviynt MCP Tool Packages Configuration
+
+none: []
+
+read_only:
+  - get_users
+  - get_user_accounts
+  - get_entitlements
+  - get_entitlement_details
+  - get_user_entitlements
+  - get_roles
+  - get_role_details
+  - get_accounts
+  - get_account_details
+  - get_endpoints
+  - get_access_request_status
+  - get_pending_approvals
+
+governance:
+  - get_users
+  - get_user_accounts
+  - get_entitlements
+  - get_entitlement_details
+  - get_user_entitlements
+  - get_roles
+  - get_role_details
+  - get_accounts
+  - get_account_details
+  - get_endpoints
+  - create_access_request
+  - get_access_request_status
+  - get_pending_approvals
+  - approve_request
+  - reject_request
+
+full:
+  - get_users
+  - create_user
+  - update_user
+  - get_user_accounts
+  - get_entitlements
+  - get_entitlement_details
+  - get_user_entitlements
+  - get_roles
+  - get_role_details
+  - create_role
+  - add_role_member
+  - remove_role_member
+  - get_accounts
+  - get_account_details
+  - enable_account
+  - disable_account
+  - get_endpoints
+  - create_access_request
+  - get_access_request_status
+  - get_pending_approvals
+  - approve_request
+  - reject_request
